@@ -29,7 +29,7 @@ claude plugin marketplace add freeyiyi1993/question-menu
 claude plugin install question-menu@cc-plugins
 ```
 
-Restart Claude Code and ask something. The menu appears on the right.
+Restart Claude Code, run `/tui fullscreen` if you are not already in the fullscreen interface, and ask something. The menu appears on the right.
 
 ## How it works
 
@@ -48,6 +48,7 @@ Titles are written in `hooks/summary.ts`, which calls `$.model.complete` (model 
 
 ## Limitations
 
+- **Needs the fullscreen interface**: in the classic interface the menu only shows above the input box. It can't be clicked, and `/q N` can't jump.
 - **Other terminals are untested**: it has only been tested in tmux on macOS. Other terminals and systems are untested.
 - **Titles use your quota**: they use the current session's login and quota, with one small Haiku call per new question that sends the question's text (up to 1,000 characters) to the model.
 - **The floating menu needs an extra Enter**: Claude Code only treats clicks on side pane buttons as the user's own action, so a click in the floating menu can't scroll the conversation directly.

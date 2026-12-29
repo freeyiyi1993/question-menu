@@ -27,7 +27,7 @@ claude plugin marketplace add freeyiyi1993/question-menu
 claude plugin install question-menu@cc-plugins
 ```
 
-重启 Claude Code，问一个问题，右边就会出现菜单。
+重启 Claude Code，输入 `/tui fullscreen` 切到全屏界面（已经是全屏就不用），问一个问题，右边就会出现菜单。
 
 ## 怎么做的
 
@@ -46,6 +46,7 @@ claude plugin install question-menu@cc-plugins
 
 ## 限制
 
+- **必须用全屏界面**：非全屏（classic）界面里，菜单只显示在输入框上方，不能点击，`/q N` 也跳不过去。
 - **其他终端未实测**：只在 macOS 的 tmux 里测过，其他终端和系统没有实测。
 - **概括要花额度**：用的是当前会话的登录和额度，每个新问题一次 Haiku 小调用，会把问题原文（最多 1000 字）发给模型。
 - **浮层里要多按一次回车**：Claude Code 只认侧栏按钮的点击是用户本人操作，浮层里的点击不能直接滚动对话。

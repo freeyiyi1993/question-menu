@@ -4,12 +4,7 @@
 
 给 [Claude Code](https://claude.com/claude-code) 用的问题菜单：把你在这次会话里问过的每个问题概括成短标题，列在对话旁边，点一下跳到对应的回答。
 
-```
-▾ 我的问题 3 · 收起
-1 东京亲子景点列表
-2 大阪亲子景点与省钱交通
-3 东京带老人出行建议
-```
+![Claude Code 右侧的问题菜单，第 3 个问题高亮](docs/screenshot.png)
 
 详细说明：[question-menu/README.md](question-menu/README.md)
 
@@ -22,7 +17,7 @@ claude plugin marketplace add freeyiyi1993/question-menu
 claude plugin install question-menu@cc-plugins
 ```
 
-重启 Claude Code，问一个问题就会出现菜单。只支持终端，桌面版、IDE、网页版里不工作。
+重启 Claude Code，输入 `/tui fullscreen` 切到全屏界面（非全屏界面里不能点击和跳转），问一个问题就会出现菜单。只支持终端，桌面版、IDE、网页版里不工作。
 
 ## 使用前知道
 

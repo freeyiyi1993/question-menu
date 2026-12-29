@@ -4,12 +4,7 @@ English | [中文](README.zh-CN.md)
 
 A menu for [Claude Code](https://claude.com/claude-code) that condenses every question you asked this session into a short title and lists them beside the conversation. Click one to jump to its answer.
 
-```
-▾ 我的问题 3 · 收起
-1 东京亲子景点列表
-2 大阪亲子景点与省钱交通
-3 东京带老人出行建议
-```
+![Claude Code with the question menu in a pane on the right; question 3 is highlighted](docs/screenshot.png)
 
 Details: [question-menu/README.en.md](question-menu/README.en.md)
 
@@ -22,7 +17,7 @@ claude plugin marketplace add freeyiyi1993/question-menu
 claude plugin install question-menu@cc-plugins
 ```
 
-Restart Claude Code and ask something. It works in the terminal only, not in the desktop app, IDEs or on the web.
+Restart Claude Code, run `/tui fullscreen` if you are not already in the fullscreen interface (the classic one can't click or jump), and ask something. It works in the terminal only, not in the desktop app, IDEs or on the web.
 
 ## Good to know
 
