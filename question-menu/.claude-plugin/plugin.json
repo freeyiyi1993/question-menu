@@ -1,0 +1,15 @@
+{
+  "name": "question-menu",
+  "version": "0.7.0",
+  "description": "Menu of short AI-written titles for every question you asked this session, docked beside the conversation; click one to jump to its answer",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "freeyiyi1993"
+  },
+  "license": "MIT",
+  "keywords": [
+    "navigation",
+    "ui",
+    "questions"
+  ]
+}

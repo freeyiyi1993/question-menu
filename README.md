@@ -1,0 +1,34 @@
+# question-menu
+
+English | [中文](README.zh-CN.md)
+
+A menu for [Claude Code](https://claude.com/claude-code) that condenses every question you asked this session into a short title and lists them beside the conversation. Click one to jump to its answer.
+
+```
+▾ 我的问题 3 · 收起
+1 东京亲子景点列表
+2 大阪亲子景点与省钱交通
+3 东京带老人出行建议
+```
+
+Details: [question-menu/README.en.md](question-menu/README.en.md)
+
+> **Testing status:** only tested on Claude Code 2.1.358, macOS + tmux. Other terminals (iTerm2, Terminal.app, Ghostty, VS Code, …), Linux and Windows are untested. Bug reports are welcome.
+
+## Install
+
+```bash
+claude plugin marketplace add freeyiyi1993/question-menu
+claude plugin install question-menu@cc-plugins
+```
+
+Restart Claude Code and ask something. It works in the terminal only, not in the desktop app, IDEs or on the web.
+
+## Good to know
+
+- The interface text is in Chinese; titles follow the language of your question.
+- Titles are written by Haiku through your own Claude Code login and count toward your usage. Up to 1,000 characters of each question are sent.
+
+## License
+
+[MIT](LICENSE)

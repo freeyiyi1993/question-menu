@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+# Claude Code 加载插件时自动生成的类型声明
+**/.claude-plugin/types/
+.handoff/
+.env
+.env.*
+*.pem
+*.key
+.netrc
+secrets/
+credentials.json
+ANNOUNCE.md
+SELF-REVIEW.md

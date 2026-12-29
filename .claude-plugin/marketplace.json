@@ -1,0 +1,14 @@
+{
+  "name": "cc-plugins",
+  "owner": {
+    "name": "freeyiyi1993"
+  },
+  "plugins": [
+    {
+      "name": "question-menu",
+      "source": "./question-menu",
+      "description": "Menu of short AI-written titles for every question you asked this session, docked beside the conversation; click one to jump to its answer"
+    }
+  ],
+  "description": "Claude Code plugins by freeyiyi1993"
+}
